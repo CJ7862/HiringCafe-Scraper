@@ -1,6 +1,6 @@
 # HiringCafe Jobs API service image. Runs the API by default; the worker
 # overrides the command in docker-compose.yml.
-FROM python:3.12.8-slim AS base
+FROM python:3.14.6-slim AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
